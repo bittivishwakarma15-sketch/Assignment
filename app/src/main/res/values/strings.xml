@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Assignment</string>
+
+    <array name="font_family">
+        <item>Font</item>
+        <item>Dancing Script</item>
+        <item>Exile</item>
+        <item>Pacific</item>
+        <item>Playfair Display</item>
+    </array>
+</resources>
